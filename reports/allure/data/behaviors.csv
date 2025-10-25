@@ -1,0 +1,7 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"Public APIs","JSONPlaceholder","POST invalid resource","0","0","1","0","0"
+"Public APIs","JSONPlaceholder","POST create post","0","0","1","0","0"
+"Public APIs","JSONPlaceholder","PUT update post","0","0","1","0","0"
+"Public APIs","JSONPlaceholder","PUT invalid resource","0","0","1","0","0"
+"Public APIs","JSONPlaceholder","GET posts by id","0","0","1","0","0"
+"Public APIs","JSONPlaceholder","GET invalid resource","0","0","1","0","0"
